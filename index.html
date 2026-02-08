@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ARMY ZONE 💜</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #6a0dad, #b983ff);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+h1, h2 {
+  margin-top: 20px;
+}
+
+.section {
+  background: rgba(255,255,255,0.15);
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 600px;
+}
+
+iframe {
+  width: 100%;
+  height: 315px;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #8e44ad;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #732d91;
+}
+
+/* Purple hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: #d7b3ff;
+  font-size: 20px;
+  animation: float 4s linear infinite;
+}
+
+@keyframes float {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>💜 WELCOME TO ARMY ZONE 💜</h1>
+<p>Made with love by an ARMY 🥹</p>
+
+<!-- SONG SECTION -->
+<div class="section">
+  <h2>🎵 BTS SONGS</h2>
+
+  <p>Dynamite</p>
+  <iframe src="https://www.youtube.com/embed/gdZLi9oWNZg" allowfullscreen></iframe>
+
+  <p>Boy With Luv</p>
+  <iframe src="https://www.youtube.com/embed/XsX3ATc3FbA" allowfullscreen></iframe>
+
+  <p>Butter</p>
+  <iframe src="https://www.youtube.com/embed/WMweEpGlu_U" allowfullscreen></iframe>
+</div>
+
+<!-- QUIZ SECTION -->
+<div class="section">
+  <h2>📝 BTS QUIZ</h2>
+
+  <p>1. How many members are in BTS?</p>
+  <button onclick="right()">7</button>
+  <button onclick="wrong()">5</button>
+
+  <p>2. BTS fandom name?</p>
+  <button onclick="right()">ARMY</button>
+  <button onclick="wrong()">BLINK</button>
+
+  <p>3. Who is the leader?</p>
+  <button onclick="right()">RM</button>
+  <button onclick="wrong()">Jin</button>
+
+  <p>4. Debut year?</p>
+  <button onclick="right()">2013</button>
+  <button onclick="wrong()">2015</button>
+
+  <p>5. Youngest member?</p>
+  <button onclick="right()">Jungkook</button>
+  <button onclick="wrong()">V</button>
+
+  <p>6. Oldest member?</p>
+  <button onclick="right()">Jin</button>
+  <button onclick="wrong()">Suga</button>
+
+  <p>7. BTS song about loving yourself?</p>
+  <button onclick="right()">Answer: Love Myself</button>
+  <button onclick="wrong()">Fire</button>
+
+  <p>8. BTS company?</p>
+  <button onclick="right()">HYBE</button>
+  <button onclick="wrong()">SM</button>
+
+  <p>9. BTS color?</p>
+  <button onclick="right()">Purple</button>
+  <button onclick="wrong()">Red</button>
+
+  <p>10. BTS greeting?</p>
+  <button onclick="right()">Bangtan Sonyeondan!</button>
+  <button onclick="wrong()">Hello World</button>
+</div>
+
+<script>
+function right() {
+  alert("Correct 💜 Borahae!");
+}
+
+function wrong() {
+  alert("Oops 😅 Try again ARMY!");
+}
+
+/* Purple hearts animation */
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "💜";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 4000);
+}, 300);
+</script>
+
+</body>
+  </html>
